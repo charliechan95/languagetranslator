@@ -20,7 +20,7 @@ def run_async_in_streamlit(coro):
     loop.close()
     return result
 
-st.title("My Translator App")
+st.title("Translator and Sentiment Analysis")
 st.write("Built with python and streamlit")
 activities = ["Translator", "Sentiment"]
 choice = st.sidebar.selectbox("Select activities", activities)
@@ -37,6 +37,26 @@ if choice == "Translator":
             st.write(translated_text)
         else:
             st.write("Please enter a phrase to translate")
+elif choice == "Sentiment":
+    st.write("Sentiment Analysis")
+
+
+
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background-color: #ADD8E6; /* Example: Light Blue for the main app background */
+    }
+    .stSidebar {
+        background-color: #90EE90; /* Example: Light Green for the sidebar */
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
+
 
 
 
